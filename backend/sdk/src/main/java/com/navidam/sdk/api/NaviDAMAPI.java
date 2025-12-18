@@ -1,5 +1,7 @@
 package com.navidam.sdk.api;
 
+import com.navidad.sdk.api.melodias.Salir;
+import com.navidad.sdk.api.melodias.melodias;
 import com.navidam.sdk.internal.html.Plantilla;
 import com.navidam.sdk.internal.melodia.Melodia;
 
@@ -18,13 +20,15 @@ public class NaviDAMAPI {
 
     public List<Melodia> listadoMelodias() {
         return List.of(
-                // LaVacaLola.crear()
+                 Salir.crear(),
+                 melodias.crear()
         );
     }
 
     public List<Plantilla> listadoPlantillas() {
         return List.of(
-                // new Plantilla("demo").path("demo.html")
+        		 new Plantilla("Plantilla1").path("Plantilla-A")
         );
     }
+    
 }
